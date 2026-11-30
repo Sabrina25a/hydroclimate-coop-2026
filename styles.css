@@ -1,0 +1,649 @@
+:root {
+
+    --forest: #2E5E3B;
+    --forest-dark: #244A2E;
+
+    --river: #4D8CBF;
+    --river-light: #78B7E5;
+
+    --clay: #C7773C;
+    --gold: #D8B24A;
+
+    --background: #F5F3ED;
+    --card: #FFFFFF;
+
+    --text: #25302B;
+    --shadow: rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Base ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'Source Sans 3', sans-serif;
+
+    background-color: var(--background);
+
+    color: var(--text);
+
+    line-height: 1.7;
+
+    background-image:
+        radial-gradient(circle at top right,
+            rgba(77, 140, 191, 0.08),
+            transparent 30%),
+
+        radial-gradient(circle at bottom left,
+            rgba(46, 94, 59, 0.10),
+            transparent 30%);
+}
+
+/* ---------- Navigation ---------- */
+
+nav {
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 3px solid var(--river);
+}
+
+.nav-container {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 1rem 2rem;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.logo {
+
+    font-size: 1.25rem;
+
+    font-weight: 700;
+
+    color: var(--forest);
+}
+
+nav ul {
+
+    display: flex;
+
+    list-style: none;
+
+    gap: 2rem;
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: var(--forest);
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+
+    color: var(--clay);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+
+    position: relative;
+
+    min-height: 90vh;
+
+    background-image:
+        linear-gradient(
+            rgba(20,40,25,0.65),
+            rgba(20,40,25,0.75)
+        ),
+        url("assets/project_images/FRB.png");
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-color: #20352a;
+
+    background-position: center;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+.hero-content {
+
+    width: 90%;
+    max-width: 900px;
+}
+
+.hero h1 {
+
+    font-family: 'Merriweather', serif;
+
+    font-size: 3.5rem;
+
+    margin-bottom: 1rem;
+}
+
+.hero h2 {
+
+    color: #d4f0ff;
+
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+
+    font-size: 1.2rem;
+
+    margin-bottom: 2rem;
+
+    line-height: 1.8;
+}
+
+/* ---------- Tags ---------- */
+
+.hero-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 1rem;
+}
+
+.hero-tags span {
+
+    background: rgba(255,255,255,0.15);
+
+    border: 1px solid rgba(255,255,255,0.3);
+
+    padding: 0.6rem 1rem;
+
+    border-radius: 999px;
+}
+
+/* ---------- Sections ---------- */
+
+section {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 5rem 2rem;
+}
+
+section h2 {
+
+    font-family: 'Merriweather', serif;
+
+    color: var(--forest);
+
+    margin-bottom: 2rem;
+
+    border-left: 6px solid var(--river);
+
+    padding-left: 1rem;
+}
+
+/* ---------- About Spacing ---------- */
+
+#about p {
+
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- River Divider ---------- */
+
+.river-divider {
+
+    height: 8px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--river),
+            var(--river-light),
+            var(--river)
+        );
+}
+
+/* ------ Figure Container ------ */
+
+.figure-container {
+
+    max-width: 1000px;
+
+    margin: 0rem auto 4rem auto;
+
+    text-align: center;
+
+    padding: 0 2rem;
+}
+
+.feature-map {
+
+    width: 50%;
+
+    max-width: 600px;
+
+    height: auto;
+
+    border-radius: 18px;
+
+    border: 4px solid white;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.figure-caption {
+
+    margin-top: 0.75rem;
+
+    font-style: italic;
+
+    color: #666;
+}
+
+/* ---------- Projects ---------- */
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 2rem;
+}
+
+.project-card {
+
+    background: white;
+
+    border-top: 6px solid var(--forest);
+
+    border-radius: 18px;
+
+    padding: 2rem;
+
+    box-shadow: 0 10px 25px var(--shadow);
+
+    transition: 0.3s;
+}
+
+.project-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 35px rgba(0,0,0,0.2);
+}
+
+.project-card h3 {
+
+    color: var(--forest);
+
+    margin-bottom: 1rem;
+}
+
+.featured {
+
+    border-top: 6px solid var(--clay);
+}
+
+.frb-image {
+
+    width: 100%;
+
+    border-radius: 10px;
+
+    margin: 1rem 0;
+}
+
+/* ---------- Buttons ---------- */
+
+.button-group {
+
+    margin-top: 1rem;
+
+    display: flex;
+
+    gap: 1rem;
+}
+
+button {
+
+    background: var(--forest);
+
+    color: white;
+
+    border: none;
+
+    padding: 0.75rem 1.25rem;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    background: var(--clay);
+}
+
+/* ---------- Skills ---------- */
+
+.skills-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 2rem;
+}
+
+.skill-box {
+
+    background: white;
+
+    padding: 2rem;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px var(--shadow);
+
+    border-left: 5px solid var(--gold);
+}
+
+/* ---------- Lessons ---------- */
+
+.lesson-card {
+
+    background: white;
+
+    margin-bottom: 1.5rem;
+
+    padding: 2rem;
+
+    border-left: 5px solid var(--river);
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- Contact ---------- */
+
+#contact a {
+
+    color: var(--river);
+
+    text-decoration: none;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+
+    border-top: none;
+
+    background: var(--forest-dark);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 2rem;
+}
+
+footer::before {
+
+    content: "";
+
+    display: block;
+
+    height: 8px;
+
+    background: linear-gradient(
+        90deg,
+        var(--river),
+        var(--river-light),
+        var(--river)
+    );
+
+    margin: -2rem -2rem 2rem -2rem;
+}
+
+.footer-content {
+
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.footer-content h3 {
+
+    font-family: 'Merriweather', serif;
+
+    margin-bottom: 0.5rem;
+}
+
+.footer-content p {
+
+    margin-bottom: 0.75rem;
+
+    opacity: 0.9;
+}
+
+.footer-links {
+
+    margin-top: 1rem;
+}
+
+.footer-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+.footer-links a:hover {
+
+    color: var(--gold);
+}
+
+.footer-links span {
+
+    margin: 0 0.75rem;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+
+    nav ul {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* ------------------------------------ */
+/* Project Pages */
+/* ------------------------------------ */
+
+.project-page {
+
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding: 5rem 2rem;
+}
+
+.project-page h1 {
+
+    font-family: 'Merriweather', serif;
+
+    color: var(--forest);
+
+    margin-bottom: 1rem;
+}
+
+.project-page h2 {
+
+    font-family: 'Merriweather', serif;
+
+    color: var(--forest);
+
+    margin-top: 2rem;
+
+    margin-bottom: 1rem;
+}
+
+.project-summary {
+
+    font-size: 1.2rem;
+
+    margin-bottom: 2rem;
+
+    color: #444;
+}
+
+.project-page ul {
+
+    margin-bottom: 2rem;
+
+    padding-left: 2rem;
+}
+
+.document-links {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    margin-bottom: 3rem;
+}
+
+.doc-button {
+
+    display: inline-block;
+
+    background: var(--forest);
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 0.8rem 1.5rem;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.doc-button:hover {
+
+    background: var(--clay);
+}
+
+.back-button {
+
+    display: inline-block;
+
+    margin-bottom: 2rem;
+
+    color: var(--river);
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.back-button:hover {
+
+    color: var(--clay);
+
+    transform: translateX(-3px);
+}
+
+/* ------------------------------------ */
+/* Hydroclimatic Drivers Workflow */
+/* ------------------------------------ */
+
+.workflow-container {
+
+    text-align: center;
+
+    margin: 2rem 0 3rem 0;
+}
+
+.workflow-image {
+
+    width: 40%;
+
+    max-width: 300px;
+
+    height: auto;
+
+    border-radius: 8px;
+
+    border: 4px solid rgb(88, 86, 81);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
