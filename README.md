@@ -73,21 +73,28 @@ Assessment of agreement between modelled and observed snow water equivalent esti
 
 ### 6. Climatic Drought
 
-Analysis of drought indicators, persistence, and hydroclimatic impacts.
+Assessment of drought development, persistence, severity, and hydroclimatic impacts using SPEI-based drought indicators.
+
+Additional analyses were completed to evaluate alternative approaches to drought characterization and event detection.
 
 ---
 
-### 7. Fraser River Basin Hydroclimatic Drivers
+### 7. Hydroclimatic Drivers
 
-Investigation of the climatic controls on annual maximum flow and spring mean flow throughout major Fraser River Basin watersheds.
+### 7. Hydroclimatic Drivers
 
-This project integrates:
+Investigation of hydroclimatic controls on annual maximum flow (AMF) and spring mean flow (MAMJ flow) across 17 Fraser River Basin watersheds.
 
-- HYDAT streamflow data
-- National Hydro Network (NHN) basin polygons
-- CaSR v3.2 climate reanalysis
-- Basin-average hydroclimatic predictor generation
-- Statistical evaluation of streamflow drivers
+Key components:
+
+- HYDAT streamflow processing
+- NHN basin delineation
+- Basin-average SWE extraction
+- Basin-average temperature extraction
+- Basin-average precipitation extraction
+- Multiple linear regression (MLR)
+- Relative importance analysis
+- Watershed-scale driver assessment
 
 ---
 
