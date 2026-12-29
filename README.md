@@ -81,8 +81,6 @@ Additional analyses were completed to evaluate alternative approaches to drought
 
 ### 7. Hydroclimatic Drivers
 
-### 7. Hydroclimatic Drivers
-
 Investigation of hydroclimatic controls on annual maximum flow (AMF) and spring mean flow (MAMJ flow) across 17 Fraser River Basin watersheds.
 
 Key components:
@@ -95,6 +93,33 @@ Key components:
 - Multiple linear regression (MLR)
 - Relative importance analysis
 - Watershed-scale driver assessment
+
+---
+
+### 8. Snow Cover Duration Analysis
+
+Investigation of seasonal snow-cover timing, duration,
+and temporal variability across the Fraser River Basin
+using CanSWE-CanEEN v8 station observations and
+CaSR v3.2 gridded snow water equivalent (SWE).
+
+Key components:
+
+- CanSWE station-based snow-cover analysis (2000–2024)
+- CaSR gridded snow-cover analysis (1980–2024)
+- Snow start date and snow end date
+- Snow-cover duration and snow-covered days
+- Exploratory and strict quality-control procedures
+- Station and grid-cell climatologies
+- Theil-Sen and Mann-Kendall trend analysis
+- FRB and regional comparisons
+- Automated workflow validation
+
+Project documentation:
+
+- `08_Report.pdf`
+- `08_CanSWE_Slides.pdf`
+- `08_CaSR_Slides.pdf`
 
 ---
 
