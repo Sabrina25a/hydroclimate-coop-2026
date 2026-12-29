@@ -115,12 +115,6 @@ Key components:
 - FRB and regional comparisons
 - Automated workflow validation
 
-Project documentation:
-
-- `08_Report.pdf`
-- `08_CanSWE_Slides.pdf`
-- `08_CaSR_Slides.pdf`
-
 ---
 
 ## Technical Skills Demonstrated
